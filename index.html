@@ -1,0 +1,1384 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Петиция · Свободный доступ к туалету</title>
+
+<!-- OG-метатеги для превью в мессенджерах -->
+<meta property="og:title" content="Петиция за свободный доступ к туалету в школе">
+<meta property="og:description" content="Мы против закрытия школьных туалетов. Подпишите петицию — вернём свободный доступ!">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#6366f1">
+
+<!-- Favicon -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🚽%3C/text%3E%3C/svg%3E">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root, [data-theme="dark"] {
+    --bg: #0f172a;
+    --card-bg: rgba(255,255,255,0.06);
+    --card-border: rgba(255,255,255,0.12);
+    --card-hover-bg: rgba(255,255,255,0.07);
+    --card-hover-border: rgba(168,85,247,0.3);
+    --text: #f8fafc;
+    --text-soft: #e2e8f0;
+    --muted: #94a3b8;
+    --dim: #64748b;
+    --white: #fff;
+    --input-bg: rgba(255,255,255,0.05);
+    --input-border: rgba(255,255,255,0.12);
+    --input-focus-bg: rgba(255,255,255,0.08);
+    --shadow: rgba(0,0,0,0.4);
+    --title-grad: linear-gradient(135deg, #fff 0%, #c7d2fe 50%, #f0abfc 100%);
+    --divider: rgba(255,255,255,0.2);
+    --progress-track: rgba(255,255,255,0.08);
+    --chip-bg: rgba(99,102,241,0.12);
+    --chip-border: rgba(99,102,241,0.3);
+    --chip-text: #c7d2fe;
+    --recent-bg: rgba(255,255,255,0.03);
+    --highlight-bg: linear-gradient(135deg, rgba(99,102,241,0.25), rgba(236,72,153,0.25));
+    --badge-bg: rgba(255,255,255,0.08);
+    --badge-border: rgba(255,255,255,0.15);
+    --badge-text: #c7d2fe;
+    --ghost-bg: rgba(255,255,255,0.04);
+    --ghost-border: rgba(255,255,255,0.18);
+    --ghost-text: #cbd5e1;
+    --mini-bg: rgba(255,255,255,0.04);
+    --mini-border: rgba(255,255,255,0.1);
+    --sig-bg: rgba(255,255,255,0.04);
+    --sig-border: rgba(255,255,255,0.08);
+    --empty-bg: rgba(255,255,255,0.03);
+    --empty-border: rgba(255,255,255,0.12);
+    --tag-bg: rgba(255,255,255,0.04);
+    --tag-border: rgba(255,255,255,0.08);
+    --home-bg: rgba(255,255,255,0.06);
+    --home-border: rgba(255,255,255,0.12);
+    --home-text: #cbd5e1;
+    --motiv-bg: linear-gradient(135deg, rgba(99,102,241,0.2), rgba(236,72,153,0.2));
+    --motiv-border: rgba(168,85,247,0.3);
+    --sig-name: #fff;
+    --sig-comment: #cbd5e1;
+    --sig-date: #64748b;
+    --orb-opacity: 0.55;
+    --chart-bar: linear-gradient(180deg, var(--brand-1), var(--brand-3));
+    --brand-1: #6366f1;
+    --brand-2: #a855f7;
+    --brand-3: #ec4899;
+    --ok: #10b981;
+    --err: #ef4444;
+  }
+
+  [data-theme="light"] {
+    --bg: #eef2f7;
+    --card-bg: rgba(255,255,255,0.85);
+    --card-border: rgba(0,0,0,0.08);
+    --card-hover-bg: #fff;
+    --card-hover-border: rgba(168,85,247,0.4);
+    --text: #1e293b;
+    --text-soft: #334155;
+    --muted: #64748b;
+    --dim: #94a3b8;
+    --white: #1e293b;
+    --input-bg: #fff;
+    --input-border: #cbd5e1;
+    --input-focus-bg: #fff;
+    --shadow: rgba(0,0,0,0.08);
+    --title-grad: linear-gradient(135deg, #1e293b 0%, #6366f1 50%, #ec4899 100%);
+    --divider: rgba(0,0,0,0.1);
+    --progress-track: rgba(0,0,0,0.08);
+    --chip-bg: rgba(99,102,241,0.1);
+    --chip-border: rgba(99,102,241,0.3);
+    --chip-text: #4f46e5;
+    --recent-bg: #f8fafc;
+    --highlight-bg: linear-gradient(135deg, rgba(99,102,241,0.12), rgba(236,72,153,0.12));
+    --badge-bg: rgba(99,102,241,0.1);
+    --badge-border: rgba(99,102,241,0.25);
+    --badge-text: #6366f1;
+    --ghost-bg: #fff;
+    --ghost-border: #cbd5e1;
+    --ghost-text: #475569;
+    --mini-bg: #f1f5f9;
+    --mini-border: #cbd5e1;
+    --sig-bg: #f8fafc;
+    --sig-border: rgba(0,0,0,0.08);
+    --empty-bg: #f8fafc;
+    --empty-border: #cbd5e1;
+    --tag-bg: #f1f5f9;
+    --tag-border: #cbd5e1;
+    --home-bg: #fff;
+    --home-border: #cbd5e1;
+    --home-text: #475569;
+    --motiv-bg: linear-gradient(135deg, rgba(99,102,241,0.1), rgba(236,72,153,0.1));
+    --motiv-border: rgba(168,85,247,0.3);
+    --sig-name: #1e293b;
+    --sig-comment: #475569;
+    --sig-date: #94a3b8;
+    --orb-opacity: 0.2;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; }
+  body {
+    font-family: 'Inter', -apple-system, "Segoe UI", Roboto, sans-serif;
+    color: var(--text);
+    background: var(--bg);
+    min-height: 100vh;
+    padding: 28px 16px 90px;
+    position: relative;
+    overflow-x: hidden;
+    transition: background 0.3s, color 0.3s;
+  }
+  body::before, body::after {
+    content: '';
+    position: fixed;
+    border-radius: 50%;
+    filter: blur(90px);
+    opacity: var(--orb-opacity);
+    z-index: -1;
+    animation: float 18s ease-in-out infinite;
+    transition: opacity 0.3s;
+  }
+  body::before { width: 520px; height: 520px; background: radial-gradient(circle, var(--brand-1), transparent 70%); top: -180px; left: -140px; }
+  body::after { width: 600px; height: 600px; background: radial-gradient(circle, var(--brand-3), transparent 70%); bottom: -220px; right: -180px; animation-delay: -6s; }
+  @keyframes float { 0%, 100% { transform: translate(0, 0) scale(1); } 50% { transform: translate(40px, -30px) scale(1.08); } }
+
+  .wrap { max-width: 780px; margin: 0 auto; position: relative; z-index: 1; }
+
+  /* THEME TOGGLE — кружок в углу */
+  .theme-toggle {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    box-shadow: 0 8px 24px var(--shadow);
+    z-index: 500;
+    transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), background 0.3s, border-color 0.3s;
+    color: var(--text);
+  }
+  .theme-toggle:hover {
+    transform: scale(1.1) rotate(15deg);
+    border-color: rgba(168,85,247,0.5);
+  }
+  .theme-toggle:active { transform: scale(0.95); }
+  .theme-toggle .icon { display: block; line-height: 1; }
+
+  /* SCREENS */
+  .screen { display: none; }
+  .screen.active { display: block; animation: fadeIn 0.45s ease; }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+
+  .topbar { display: flex; align-items: center; justify-content: space-between; margin-bottom: 18px; min-height: 40px; gap: 8px; }
+  .home-btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 9px 16px;
+    background: var(--home-bg);
+    border: 1px solid var(--home-border);
+    border-radius: 100px;
+    color: var(--home-text);
+    font-family: inherit; font-size: 13px; font-weight: 600;
+    cursor: pointer; transition: all 0.2s;
+    backdrop-filter: blur(10px);
+  }
+  .home-btn:hover { background: rgba(168,85,247,0.14); border-color: rgba(168,85,247,0.4); color: var(--white); transform: translateX(-2px); }
+  .home-btn svg { width: 15px; height: 15px; }
+  .screen-tag {
+    font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase;
+    color: var(--muted);
+    padding: 6px 14px;
+    background: var(--tag-bg);
+    border: 1px solid var(--tag-border);
+    border-radius: 100px;
+  }
+
+  .hero { text-align: center; padding: 4px 8px 28px; }
+  .badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 8px 16px;
+    background: var(--badge-bg);
+    border: 1px solid var(--badge-border);
+    border-radius: 100px;
+    font-size: 13px; font-weight: 600; color: var(--badge-text);
+    backdrop-filter: blur(10px);
+    margin-bottom: 16px;
+  }
+  .badge .dot { width: 8px; height: 8px; background: var(--ok); border-radius: 50%; box-shadow: 0 0 12px var(--ok); animation: pulse 2s infinite; }
+  @keyframes pulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.6; transform: scale(1.3); } }
+  .hero h1 {
+    font-size: clamp(24px, 4.5vw, 36px);
+    font-weight: 900; line-height: 1.15; letter-spacing: -0.02em;
+    background: var(--title-grad);
+    -webkit-background-clip: text; background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 12px;
+  }
+  .hero p { font-size: 15px; color: var(--muted); max-width: 500px; margin: 0 auto; line-height: 1.5; }
+
+  .card {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 24px;
+    padding: 28px;
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    box-shadow: 0 20px 60px var(--shadow);
+    margin-bottom: 22px;
+    transition: background 0.3s, border-color 0.3s, box-shadow 0.3s;
+  }
+
+  .petition-text h2 { font-size: 22px; font-weight: 800; margin-bottom: 16px; color: var(--white); letter-spacing: -0.01em; }
+  .petition-text p { font-size: 15px; line-height: 1.7; margin-bottom: 14px; color: var(--text-soft); }
+  .petition-text b { color: var(--white); }
+  .petition-text ul { margin: 14px 0 16px 4px; list-style: none; padding: 0; }
+  .petition-text li { position: relative; padding-left: 30px; margin-bottom: 10px; line-height: 1.55; font-size: 15px; color: var(--text-soft); }
+  .petition-text li::before {
+    content: '✓'; position: absolute; left: 0; top: 0;
+    width: 20px; height: 20px;
+    background: linear-gradient(135deg, var(--brand-1), var(--brand-3));
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 12px; font-weight: 800; color: #fff;
+  }
+  .highlight {
+    background: var(--highlight-bg);
+    border-left: 3px solid var(--brand-2);
+    padding: 14px 16px;
+    border-radius: 10px;
+    font-weight: 600; color: var(--white);
+    margin: 16px 0;
+  }
+  .divider { height: 1px; background: linear-gradient(90deg, transparent, var(--divider), transparent); margin: 24px 0; border: none; }
+
+  .actions { display: flex; flex-direction: column; align-items: center; gap: 12px; margin-top: 20px; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+    padding: 15px 40px;
+    background: linear-gradient(135deg, var(--brand-1), var(--brand-2), var(--brand-3));
+    background-size: 200% 200%;
+    color: #fff; border: none; border-radius: 12px;
+    font-size: 16px; font-weight: 700; font-family: inherit;
+    cursor: pointer;
+    transition: transform 0.15s, box-shadow 0.2s, background-position 0.5s;
+    box-shadow: 0 8px 24px rgba(99,102,241,0.4);
+  }
+  .btn:hover { transform: translateY(-2px); background-position: 100% 0; box-shadow: 0 12px 32px rgba(168,85,247,0.5); }
+  .btn:active { transform: translateY(0); }
+  .btn-full { width: 100%; margin-top: 6px; }
+
+  .btn-ghost {
+    display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+    padding: 13px 32px;
+    background: var(--ghost-bg);
+    border: 1.5px solid var(--ghost-border);
+    color: var(--ghost-text); border-radius: 12px;
+    font-size: 15px; font-weight: 600; font-family: inherit;
+    cursor: pointer; transition: all 0.2s; backdrop-filter: blur(10px);
+  }
+  .btn-ghost:hover { background: rgba(168,85,247,0.14); border-color: rgba(168,85,247,0.5); color: var(--white); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(168,85,247,0.2); }
+  .btn-ghost:active { transform: translateY(0); }
+  .btn-ghost .count-pill {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-width: 26px; height: 22px; padding: 0 8px;
+    background: linear-gradient(135deg, var(--brand-1), var(--brand-3));
+    color: #fff; border-radius: 100px;
+    font-size: 12px; font-weight: 800;
+  }
+
+  .mini-actions { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-top: 4px; }
+  .btn-mini {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 8px 14px;
+    background: var(--mini-bg);
+    border: 1px solid var(--mini-border);
+    color: var(--muted);
+    border-radius: 100px;
+    font-family: inherit; font-size: 12.5px; font-weight: 600;
+    cursor: pointer; transition: all 0.2s;
+  }
+  .btn-mini:hover { background: rgba(168,85,247,0.14); border-color: rgba(168,85,247,0.35); color: var(--white); }
+  .btn-mini svg { width: 14px; height: 14px; }
+
+  .btn-link {
+    display: inline-block;
+    background: transparent; border: none;
+    color: var(--muted); font-family: inherit; font-size: 14px;
+    cursor: pointer; padding: 6px 12px;
+    text-decoration: underline; text-decoration-color: var(--divider);
+    text-underline-offset: 4px;
+    transition: color 0.2s;
+  }
+  .btn-link:hover { color: var(--white); }
+
+  .form-group { margin-bottom: 14px; }
+  label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 7px; color: var(--text-soft); letter-spacing: 0.02em; }
+  input[type="text"], textarea, select {
+    width: 100%; padding: 13px 16px;
+    background: var(--input-bg);
+    border: 1.5px solid var(--input-border);
+    border-radius: 12px;
+    font-size: 15px; font-family: inherit; color: var(--text);
+    transition: all 0.2s;
+  }
+  input[type="text"]::placeholder, textarea::placeholder { color: var(--dim); }
+  input[type="text"]:focus, textarea:focus, select:focus {
+    outline: none; border-color: var(--brand-2);
+    background: var(--input-focus-bg);
+    box-shadow: 0 0 0 4px rgba(168,85,247,0.15);
+  }
+  textarea { resize: vertical; min-height: 76px; }
+
+  /* Emoji picker */
+  .emoji-picker { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .emoji-btn {
+    width: 42px; height: 42px;
+    border-radius: 12px;
+    background: var(--input-bg);
+    border: 1.5px solid var(--input-border);
+    font-size: 22px; cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+    transition: all 0.15s;
+    font-family: inherit;
+  }
+  .emoji-btn:hover { transform: scale(1.1); border-color: rgba(168,85,247,0.5); }
+  .emoji-btn.selected {
+    background: linear-gradient(135deg, var(--brand-1), var(--brand-3));
+    border-color: transparent;
+    box-shadow: 0 4px 12px rgba(168,85,247,0.4);
+  }
+
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .chip {
+    padding: 6px 12px;
+    background: var(--chip-bg);
+    border: 1px solid var(--chip-border);
+    color: var(--chip-text);
+    border-radius: 100px;
+    font-size: 12.5px; font-weight: 500;
+    cursor: pointer;
+    transition: all 0.15s;
+    font-family: inherit;
+    white-space: nowrap;
+  }
+  .chip:hover { background: rgba(99,102,241,0.25); border-color: rgba(168,85,247,0.5); color: var(--white); transform: translateY(-1px); }
+  .chips-label { font-size: 11.5px; color: var(--muted); margin-top: 8px; margin-bottom: 4px; font-weight: 500; }
+
+  .msg { padding: 12px 16px; border-radius: 12px; font-size: 14px; font-weight: 500; margin-bottom: 14px; display: none; animation: slideIn 0.3s ease; }
+  @keyframes slideIn { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: translateY(0); } }
+  .msg.ok { background: rgba(16,185,129,0.15); border: 1px solid rgba(16,185,129,0.4); color: #6ee7b7; display: block; }
+  .msg.err { background: rgba(239,68,68,0.15); border: 1px solid rgba(239,68,68,0.4); color: #fca5a5; display: block; }
+
+  .motivation p { font-size: 15px; line-height: 1.7; margin-bottom: 12px; color: var(--text-soft); }
+  .motivation .accent-line {
+    font-size: 17px; font-weight: 700; color: var(--white);
+    padding: 18px 20px; margin-top: 16px;
+    text-align: center; line-height: 1.5;
+    background: var(--motiv-bg);
+    border-radius: 14px;
+    border: 1px solid var(--motiv-border);
+  }
+
+  .counter-big { text-align: center; margin-bottom: 18px; }
+  .counter-num {
+    font-size: 72px; font-weight: 900; line-height: 1;
+    background: linear-gradient(135deg, var(--brand-1), var(--brand-3));
+    -webkit-background-clip: text; background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .counter-label { font-size: 14px; color: var(--muted); margin-top: 6px; font-weight: 500; }
+  .progress { height: 10px; background: var(--progress-track); border-radius: 100px; overflow: hidden; margin-bottom: 10px; }
+  .progress-bar {
+    height: 100%; width: 0%;
+    background: linear-gradient(90deg, var(--brand-1), var(--brand-2), var(--brand-3));
+    border-radius: 100px;
+    transition: width 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 0 20px rgba(168,85,247,0.6);
+  }
+  .progress-text { text-align: center; font-size: 13px; color: var(--muted); margin-bottom: 4px; }
+  .progress-text b { color: var(--white); font-weight: 700; }
+  .progress-meta {
+    display: flex; justify-content: space-between;
+    font-size: 12px; color: var(--muted);
+    margin-top: 8px;
+  }
+
+  .recent-label { font-size: 12px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--muted); margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
+  .recent-label::before { content: ''; width: 6px; height: 6px; background: var(--ok); border-radius: 50%; box-shadow: 0 0 10px var(--ok); animation: pulse 2s infinite; }
+  .recent-list { display: flex; flex-direction: column; gap: 8px; }
+  .recent-item {
+    display: flex; align-items: center; gap: 10px;
+    padding: 8px 12px;
+    background: var(--recent-bg);
+    border-radius: 10px;
+    font-size: 13.5px;
+    animation: slideIn 0.4s ease;
+  }
+  .recent-item .mini-avatar {
+    width: 28px; height: 28px; border-radius: 50%;
+    background: linear-gradient(135deg, var(--brand-1), var(--brand-3));
+    display: flex; align-items: center; justify-content: center;
+    font-size: 14px; font-weight: 800; color: #fff;
+    flex-shrink: 0;
+  }
+  .recent-item b { color: var(--white); font-weight: 600; }
+  .recent-item .time { margin-left: auto; color: var(--muted); font-size: 11.5px; }
+
+  /* TOP CLASSES */
+  .top-classes h3 { font-size: 17px; font-weight: 800; margin-bottom: 14px; color: var(--white); display: flex; align-items: center; gap: 10px; }
+  .top-classes h3::before { content: ''; width: 4px; height: 20px; background: linear-gradient(180deg, var(--brand-1), var(--brand-3)); border-radius: 2px; }
+  .class-row { display: flex; align-items: center; gap: 12px; padding: 8px 0; }
+  .class-rank {
+    width: 26px; height: 26px; border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 12px; font-weight: 800;
+    background: var(--input-bg);
+    color: var(--muted);
+    flex-shrink: 0;
+  }
+  .class-rank.rank-1 { background: linear-gradient(135deg, #f59e0b, #f97316); color: #fff; }
+  .class-rank.rank-2 { background: linear-gradient(135deg, #94a3b8, #64748b); color: #fff; }
+  .class-rank.rank-3 { background: linear-gradient(135deg, #b45309, #92400e); color: #fff; }
+  .class-name { font-weight: 700; font-size: 14px; color: var(--white); min-width: 44px; }
+  .class-bar-wrap { flex: 1; height: 10px; background: var(--progress-track); border-radius: 100px; overflow: hidden; }
+  .class-bar { height: 100%; background: linear-gradient(90deg, var(--brand-1), var(--brand-3)); border-radius: 100px; transition: width 0.6s ease; }
+  .class-count { font-size: 13px; font-weight: 700; color: var(--muted); min-width: 30px; text-align: right; }
+
+  /* ACTIVITY CHART */
+  .activity h3 { font-size: 17px; font-weight: 800; margin-bottom: 14px; color: var(--white); display: flex; align-items: center; gap: 10px; }
+  .activity h3::before { content: ''; width: 4px; height: 20px; background: linear-gradient(180deg, var(--brand-1), var(--brand-3)); border-radius: 2px; }
+  .chart { display: flex; align-items: flex-end; gap: 8px; height: 120px; padding: 8px 0; }
+  .chart-col { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 6px; }
+  .chart-bar {
+    width: 100%;
+    min-height: 4px;
+    background: linear-gradient(180deg, var(--brand-1), var(--brand-3));
+    border-radius: 6px 6px 0 0;
+    transition: height 0.5s ease;
+    position: relative;
+  }
+  .chart-bar-value {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 2px;
+  }
+  .chart-date { font-size: 10px; color: var(--muted); font-weight: 600; }
+
+  /* LAWS */
+  .laws h3 { font-size: 17px; font-weight: 800; margin-bottom: 14px; color: var(--white); display: flex; align-items: center; gap: 10px; }
+  .laws h3::before { content: ''; width: 4px; height: 20px; background: linear-gradient(180deg, var(--brand-1), var(--brand-3)); border-radius: 2px; }
+  .law-item {
+    padding: 12px 14px;
+    background: var(--input-bg);
+    border-left: 3px solid var(--brand-2);
+    border-radius: 8px;
+    margin-bottom: 10px;
+  }
+  .law-title { font-size: 13.5px; font-weight: 700; color: var(--white); margin-bottom: 4px; }
+  .law-text { font-size: 12.5px; color: var(--muted); line-height: 1.55; }
+
+  /* QR */
+  .qr-block { display: flex; align-items: center; gap: 20px; padding: 14px; background: var(--input-bg); border-radius: 14px; }
+  .qr-block img { width: 110px; height: 110px; border-radius: 10px; background: #fff; padding: 6px; }
+  .qr-block-text { flex: 1; }
+  .qr-block-text .qr-title { font-weight: 800; font-size: 15px; color: var(--white); margin-bottom: 4px; }
+  .qr-block-text .qr-sub { font-size: 13px; color: var(--muted); line-height: 1.5; }
+
+  /* CONTROLS */
+  .controls { display: flex; gap: 10px; margin-bottom: 16px; flex-wrap: wrap; }
+  .controls input, .controls select {
+    flex: 1; min-width: 140px;
+    padding: 10px 14px;
+    background: var(--input-bg);
+    border: 1.5px solid var(--input-border);
+    border-radius: 10px;
+    font-size: 14px; font-family: inherit; color: var(--text);
+    transition: all 0.2s;
+  }
+  .controls input::placeholder { color: var(--dim); }
+  .controls input:focus, .controls select:focus {
+    outline: none; border-color: var(--brand-2);
+    background: var(--input-focus-bg);
+  }
+  .controls select { cursor: pointer; }
+  .controls select option { background: var(--bg); color: var(--text); }
+
+  .sig-list { display: flex; flex-direction: column; gap: 10px; }
+  .sig-item {
+    display: flex; align-items: flex-start; gap: 14px;
+    padding: 12px 14px;
+    background: var(--sig-bg);
+    border: 1px solid var(--sig-border);
+    border-radius: 14px;
+    animation: slideIn 0.35s ease;
+    transition: background 0.2s, border-color 0.2s;
+  }
+  .sig-item:hover { background: var(--card-hover-bg); border-color: var(--card-hover-border); }
+  .sig-avatar {
+    width: 42px; height: 42px; border-radius: 50%;
+    background: linear-gradient(135deg, var(--brand-1), var(--brand-3));
+    color: #fff; display: flex; align-items: center; justify-content: center;
+    font-weight: 800; font-size: 18px; flex-shrink: 0;
+    box-shadow: 0 4px 12px rgba(99,102,241,0.35);
+  }
+  .sig-body { flex: 1; min-width: 0; }
+  .sig-name { font-weight: 700; font-size: 15px; color: var(--sig-name); display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+  .sig-class { font-size: 12px; padding: 3px 9px; background: rgba(168,85,247,0.2); color: #d8b4fe; border-radius: 100px; font-weight: 600; }
+  .sig-comment { color: var(--sig-comment); font-size: 13.5px; margin-top: 5px; line-height: 1.5; word-wrap: break-word; }
+  .sig-date { color: var(--sig-date); font-size: 11.5px; margin-top: 4px; }
+  .empty { text-align: center; padding: 30px 20px; color: var(--muted); font-size: 14px; background: var(--empty-bg); border: 1px dashed var(--empty-border); border-radius: 14px; }
+  .empty-emoji { font-size: 32px; display: block; margin-bottom: 8px; opacity: 0.7; }
+
+  /* TOAST */
+  .milestone-toast {
+    position: fixed;
+    top: 20px; left: 50%;
+    transform: translate(-50%, -120px);
+    background: linear-gradient(135deg, #6366f1, #ec4899);
+    color: #fff;
+    padding: 16px 24px;
+    border-radius: 16px;
+    box-shadow: 0 20px 60px rgba(168,85,247,0.5);
+    display: flex; align-items: center; gap: 14px;
+    z-index: 10000;
+    transition: transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+    max-width: 90vw;
+  }
+  .milestone-toast.show { transform: translate(-50%, 0); }
+  .milestone-toast .emoji { font-size: 32px; line-height: 1; }
+  .milestone-toast .text { font-size: 14px; line-height: 1.4; }
+  .milestone-toast .text b { display: block; font-size: 16px; margin-bottom: 2px; }
+
+  /* ADMIN PANEL */
+  .admin-panel {
+    position: fixed; inset: 0;
+    background: rgba(0,0,0,0.7);
+    backdrop-filter: blur(6px);
+    z-index: 10001;
+    display: flex; align-items: center; justify-content: center;
+    padding: 20px;
+  }
+  .admin-card {
+    background: var(--bg);
+    border: 1px solid var(--card-border);
+    border-radius: 20px;
+    padding: 28px;
+    max-width: 500px; width: 100%;
+    max-height: 90vh; overflow-y: auto;
+    color: var(--text);
+    box-shadow: 0 20px 60px rgba(0,0,0,0.6);
+  }
+  .admin-card h2 { font-size: 20px; font-weight: 800; margin-bottom: 16px; color: var(--white); }
+  .admin-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 18px; }
+  .admin-stat {
+    padding: 12px;
+    background: var(--input-bg);
+    border-radius: 10px;
+    text-align: center;
+  }
+  .admin-stat .num { font-size: 22px; font-weight: 800; color: var(--brand-2); }
+  .admin-stat .lbl { font-size: 11px; color: var(--muted); margin-top: 2px; }
+  .admin-actions { display: flex; flex-direction: column; gap: 8px; }
+  .admin-actions button {
+    padding: 11px 18px;
+    background: var(--input-bg);
+    border: 1px solid var(--input-border);
+    color: var(--text);
+    border-radius: 10px;
+    font-family: inherit; font-size: 14px; font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .admin-actions button:hover { background: rgba(168,85,247,0.15); border-color: rgba(168,85,247,0.4); }
+  .admin-actions button.danger { color: var(--err); border-color: rgba(239,68,68,0.3); }
+  .admin-actions button.danger:hover { background: rgba(239,68,68,0.15); border-color: var(--err); }
+
+  footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 24px; line-height: 1.6; }
+
+  /* REDUCED MOTION */
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+    body::before, body::after { animation: none; }
+  }
+
+  @media print {
+    body { background: #fff !important; color: #000 !important; padding: 20px !important; }
+    body::before, body::after { display: none !important; }
+    .topbar, .hero .badge, .hero p, .actions, .mini-actions, footer, .recent-card, .btn, .btn-ghost, .btn-link, .divider, .controls, .chips, .chips-label, .milestone-toast, .theme-toggle, .admin-panel, .top-classes-card, .activity-card, .laws-card, .qr-card { display: none !important; }
+    .screen:not(#screen-1) { display: none !important; }
+    #screen-1 { display: block !important; }
+    .card { background: #fff !important; border: 1px solid #ddd !important; box-shadow: none !important; backdrop-filter: none !important; padding: 0 !important; margin: 0 !important; }
+    .petition-text, .petition-text * { color: #000 !important; -webkit-text-fill-color: #000 !important; }
+    .petition-text b { font-weight: 800 !important; }
+    .highlight { background: #f0f0f0 !important; border-left: 3px solid #333 !important; color: #000 !important; }
+    .hero h1 { color: #000 !important; -webkit-text-fill-color: #000 !important; font-size: 22px !important; }
+    .petition-text li::before { background: #333 !important; color: #fff !important; }
+  }
+
+  @media (max-width: 520px) {
+    .card { padding: 20px; border-radius: 20px; }
+    .counter-num { font-size: 56px; }
+    .btn { padding: 14px 28px; font-size: 15px; }
+    .btn-ghost { padding: 12px 24px; font-size: 14px; }
+    .topbar { margin-bottom: 12px; }
+    .qr-block { flex-direction: column; text-align: center; }
+    .theme-toggle { width: 46px; height: 46px; font-size: 20px; bottom: 14px; right: 14px; }
+    .chart { height: 90px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Тост -->
+<div class="milestone-toast" id="milestoneToast" role="status" aria-live="polite">
+  <div class="emoji" id="milestoneEmoji">🎉</div>
+  <div class="text">
+    <b id="milestoneTitle">Ты — 1-й подписант!</b>
+    <span id="milestoneSub">Спасибо, что не остался в стороне.</span>
+  </div>
+</div>
+
+<!-- Кружок переключения темы -->
+<button class="theme-toggle" id="themeToggle" aria-label="Переключить тему" title="Переключить тему">
+  <span class="icon" id="themeIcon">🌙</span>
+</button>
+
+<!-- Админка -->
+<div class="admin-panel" id="adminPanel" style="display:none;" role="dialog" aria-modal="true">
+  <div class="admin-card">
+    <h2>🛠 Админ-панель</h2>
+    <div class="admin-stats" id="adminStats"></div>
+    <div class="admin-actions">
+      <button id="adminExportCSV">📊 Экспорт CSV</button>
+      <button id="adminExportJSON">💾 Резервная копия (JSON)</button>
+      <button id="adminReset" class="danger">🗑 Удалить все подписи</button>
+      <button id="adminClose">✖ Закрыть</button>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+
+  <!-- ЭКРАН 1: Документ -->
+  <div class="screen active" id="screen-1">
+    <div class="hero">
+      <div class="badge"><span class="dot"></span>Петиция · Онлайн-сбор подписей</div>
+      <h1>Свободный доступ к туалету — право каждого ученика</h1>
+      <p>Петиция против закрытия школьных туалетов и за справедливое решение конфликта</p>
+    </div>
+
+    <div class="card">
+      <div class="petition-text">
+        <h2>Обращение к администрации школы</h2>
+        <p>
+          В нашей школе произошёл неприятный инцидент: кто-то испортил унитаз
+          в мужском туалете. В ответ администрация <b>закрыла доступ в туалет</b>
+          для всех учеников и теперь открывает его <b>только по личной просьбе</b>
+          каждого, кто хочет туда попасть.
+        </p>
+
+        <div class="highlight">
+          Такой подход наказывает всех за поступок одного человека. Мы,
+          учащиеся, считаем это несправедливым и требуем пересмотреть решение.
+        </div>
+
+        <p>Мы требуем:</p>
+        <ul>
+          <li>Вернуть <b>свободный доступ в туалет</b> для всех учеников.</li>
+          <li>Не наказывать всех за поступок одного человека.</li>
+          <li>Направить силы на <b>поиск виновника</b>, а не на бесконечное «открыть — закрыть» туалет.</li>
+          <li>Обеспечить нормальные санитарные условия в школе.</li>
+        </ul>
+
+        <p>
+          <b>Не все ученики готовы просить открыть туалет.</b> Многие стесняются,
+          боятся, что над ними будут смеяться, или просто не хотят привлекать
+          к себе внимания. В итоге эти ребята вынуждены <b>молча терпеть</b>
+          до конца уроков и до дома — это унизительно и вредно для здоровья.
+        </p>
+
+        <p>
+          Обычные школьники не должны страдать из-за чьей-то выходки.
+          Ограничение доступа в туалет — это нарушение базовых санитарных норм
+          и унижение достоинства учеников.
+        </p>
+      </div>
+
+      <hr class="divider">
+
+      <div class="actions">
+        <button class="btn" id="toFormBtn">✍️ Подписать петицию</button>
+        <button class="btn-ghost" id="viewSigsBtn">
+          <span>👀 Посмотреть голоса</span>
+          <span class="count-pill" id="hintCount">0</span>
+        </button>
+        <div class="mini-actions">
+          <button class="btn-mini" id="shareBtn" aria-label="Поделиться">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+            Поделиться
+          </button>
+          <button class="btn-mini" id="shareTgBtn" aria-label="Поделиться в Telegram">📨 Telegram</button>
+          <button class="btn-mini" id="shareVkBtn" aria-label="Поделиться во ВКонтакте">🅥 ВКонтакте</button>
+          <button class="btn-mini" id="printBtn" aria-label="Печать или PDF">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+            Печать / PDF
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- QR -->
+    <div class="card qr-card">
+      <div class="qr-block">
+        <img id="qrImg" alt="QR-код для быстрого доступа к петиции">
+        <div class="qr-block-text">
+          <div class="qr-title">📱 Отсканируй телефоном</div>
+          <div class="qr-sub">Покажи этот QR одноклассникам — они сразу попадут на страницу петиции.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Топ классов -->
+    <div class="card top-classes top-classes-card" id="topClassesCard" style="display:none;">
+      <h3>Топ классов</h3>
+      <div id="topClassesList"></div>
+    </div>
+
+    <!-- График активности -->
+    <div class="card activity activity-card" id="activityCard" style="display:none;">
+      <h3>Активность за неделю</h3>
+      <div class="chart" id="activityChart"></div>
+    </div>
+
+    <!-- Законы -->
+    <div class="card laws laws-card">
+      <h3>Это не просто каприз</h3>
+      <div class="law-item">
+        <div class="law-title">ФЗ «Об образовании», ст. 34</div>
+        <div class="law-text">Обучающимся предоставляются академические права, включая право на уважение человеческого достоинства, охрану здоровья и создание условий для обучения.</div>
+      </div>
+      <div class="law-item">
+        <div class="law-title">Конституция РФ, ст. 21</div>
+        <div class="law-text">Достоинство личности охраняется государством. Ничто не может быть основанием для его умаления.</div>
+      </div>
+      <div class="law-item">
+        <div class="law-title">СанПиН 2.4.2.2821-10</div>
+        <div class="law-text">Устанавливает санитарные требования к условиям обучения, включая обеспечение учащихся туалетами в свободном доступе.</div>
+      </div>
+    </div>
+
+    <!-- Недавно подписали -->
+    <div class="card recent-card" id="recentCard" style="display:none;">
+      <div class="recent-label">Недавно подписали</div>
+      <div class="recent-list" id="recentList"></div>
+    </div>
+  </div>
+
+  <!-- ЭКРАН 2: Подпись -->
+  <div class="screen" id="screen-2">
+    <div class="topbar">
+      <button class="home-btn" data-home aria-label="На главную">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        На главную
+      </button>
+      <div class="screen-tag">Ваша подпись</div>
+    </div>
+
+    <div class="hero"><h1>Ваш голос важен</h1></div>
+
+    <div class="card">
+      <div class="motivation">
+        <p>Каждая подпись — это голос, который нельзя заглушить. Одна подпись кажется мелочью, но вместе мы — сотни, и с нашим мнением придётся считаться.</p>
+        <p>Мы не просим о многом. Мы просим лишь о том, что должно быть по праву — о достоинстве, о здоровье, о нормальном отношении к ученикам.</p>
+        <div class="accent-line">Оставьте подпись — и пусть администрация услышит,<br>что мы не согласны молчать.</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <form id="signForm" novalidate>
+        <div class="msg" id="msg"></div>
+
+        <div class="form-group">
+          <label for="name">Имя и фамилия *</label>
+          <input type="text" id="name" placeholder="Например: Иван Петров" maxlength="60" required autocomplete="name">
+        </div>
+
+        <div class="form-group">
+          <label for="cls">Класс</label>
+          <input type="text" id="cls" placeholder="Например: 9Б" maxlength="10" autocomplete="off">
+        </div>
+
+        <div class="form-group">
+          <label>Выберите эмодзи-аватар</label>
+          <div class="emoji-picker" id="emojiPicker">
+            <button type="button" class="emoji-btn selected" data-emoji="🦊" aria-label="Лиса">🦊</button>
+            <button type="button" class="emoji-btn" data-emoji="🐺" aria-label="Волк">🐺</button>
+            <button type="button" class="emoji-btn" data-emoji="🌟" aria-label="Звезда">🌟</button>
+            <button type="button" class="emoji-btn" data-emoji="🚀" aria-label="Ракета">🚀</button>
+            <button type="button" class="emoji-btn" data-emoji="🔥" aria-label="Огонь">🔥</button>
+            <button type="button" class="emoji-btn" data-emoji="🦁" aria-label="Лев">🦁</button>
+            <button type="button" class="emoji-btn" data-emoji="🐻" aria-label="Медведь">🐻</button>
+            <button type="button" class="emoji-btn" data-emoji="🐯" aria-label="Тигр">🐯</button>
+            <button type="button" class="emoji-btn" data-emoji="🦉" aria-label="Сова">🦉</button>
+            <button type="button" class="emoji-btn" data-emoji="🐸" aria-label="Жаба">🐸</button>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="comment">Комментарий (необязательно)</label>
+          <textarea id="comment" placeholder="Почему вы за свободный доступ к туалету?" maxlength="200"></textarea>
+          <div class="chips-label">Или выберите готовое:</div>
+          <div class="chips" id="chips">
+            <button type="button" class="chip" data-phrase="Мы не должны терпеть!">Мы не должны терпеть!</button>
+            <button type="button" class="chip" data-phrase="Это несправедливо!">Это несправедливо!</button>
+            <button type="button" class="chip" data-phrase="Верните свободный доступ!">Верните доступ!</button>
+            <button type="button" class="chip" data-phrase="Ученики не виноваты!">Ученики не виноваты!</button>
+            <button type="button" class="chip" data-phrase="Ищите виновного, а не наказывайте всех!">Ищите виновного!</button>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-full">✍️ Отправить подпись</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ЭКРАН 3: Голоса -->
+  <div class="screen" id="screen-3">
+    <div class="topbar">
+      <button class="home-btn" data-home aria-label="На главную">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        На главную
+      </button>
+      <div class="screen-tag">Голоса учеников</div>
+    </div>
+
+    <div class="hero"><h1>Уже подписали</h1></div>
+
+    <div class="card">
+      <div class="counter-big">
+        <div class="counter-num" id="countNum">0</div>
+        <div class="counter-label">человек уже подписали</div>
+      </div>
+      <div class="progress"><div class="progress-bar" id="progressBar"></div></div>
+      <div class="progress-text" id="progressText">Цель — <b>100</b> подписей</div>
+      <div class="progress-meta">
+        <span id="meta24h">За 24 часа: 0</span>
+        <span id="metaRemaining">Осталось: 100</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="controls">
+        <input type="text" id="searchInput" placeholder="🔍 Поиск по имени, классу, комментарию…" aria-label="Поиск по подписям">
+        <select id="sortSelect" aria-label="Сортировка">
+          <option value="newest">Сначала новые</option>
+          <option value="oldest">Сначала старые</option>
+          <option value="class">По классу</option>
+        </select>
+      </div>
+      <div class="sig-list" id="sigList"></div>
+    </div>
+
+    <div class="actions">
+      <button class="btn" id="toFormFromListBtn">✍️ Подписать петицию</button>
+      <button class="btn-link" data-home>← Вернуться к документу</button>
+    </div>
+  </div>
+
+  <footer>
+    Петиция создана учениками школы. Подписи сохраняются локально в вашем браузере.
+  </footer>
+
+</div>
+
+<script>
+  const STORAGE_KEY = 'school_toilet_petition_v7';
+  const THEME_KEY = 'school_toilet_theme';
+  const GOAL = 100;
+  const MILESTONES = {
+    10: { emoji: '🔥', title: '10 подписей!', sub: 'Хорошее начало — не останавливаемся!' },
+    25: { emoji: '🎉', title: '25 подписей!', sub: 'Мы на четверти пути!' },
+    50: { emoji: '💪', title: '50 подписей!', sub: 'Половина цели — отличный темп!' },
+    75: { emoji: '🚀', title: '75 подписей!', sub: 'Уже почти у цели!' },
+    100: { emoji: '🏆', title: '100 подписей!', sub: 'Цель достигнута — передаём администрации!' }
+  };
+  const BAD_WORDS = ['хуй','хуя','пизд','бляд','блят','ебат','ебал','ебан','сук','мраз','говн','долбо','муд','залуп','пидор','пидар','гондон'];
+
+  const screens = { 1: document.getElementById('screen-1'), 2: document.getElementById('screen-2'), 3: document.getElementById('screen-3') };
+  const form = document.getElementById('signForm');
+  const nameInput = document.getElementById('name');
+  const clsInput = document.getElementById('cls');
+  const commentInput = document.getElementById('comment');
+  const msg = document.getElementById('msg');
+  const countNum = document.getElementById('countNum');
+  const progressBar = document.getElementById('progressBar');
+  const progressText = document.getElementById('progressText');
+  const meta24h = document.getElementById('meta24h');
+  const metaRemaining = document.getElementById('metaRemaining');
+  const sigList = document.getElementById('sigList');
+  const hintCount = document.getElementById('hintCount');
+  const recentCard = document.getElementById('recentCard');
+  const recentList = document.getElementById('recentList');
+  const searchInput = document.getElementById('searchInput');
+  const sortSelect = document.getElementById('sortSelect');
+  const milestoneToast = document.getElementById('milestoneToast');
+  const topClassesCard = document.getElementById('topClassesCard');
+  const topClassesList = document.getElementById('topClassesList');
+  const activityCard = document.getElementById('activityCard');
+  const activityChart = document.getElementById('activityChart');
+  const themeToggle = document.getElementById('themeToggle');
+  const themeIcon = document.getElementById('themeIcon');
+  const adminPanel = document.getElementById('adminPanel');
+
+  let selectedEmoji = '🦊';
+  let previousCount = 0;
+
+  // ============ ТЕМА ============
+  function applyTheme(t) {
+    document.documentElement.setAttribute('data-theme', t);
+    themeIcon.textContent = t === 'dark' ? '🌙' : '☀️';
+    localStorage.setItem(THEME_KEY, t);
+  }
+  function initTheme() {
+    const saved = localStorage.getItem(THEME_KEY);
+    const prefersLight = window.matchMedia('(prefers-color-scheme: light)').matches;
+    applyTheme(saved || (prefersLight ? 'light' : 'dark'));
+  }
+  themeToggle.addEventListener('click', () => {
+    const cur = document.documentElement.getAttribute('data-theme');
+    applyTheme(cur === 'dark' ? 'light' : 'dark');
+  });
+
+  // ============ ДАННЫЕ ============
+  function loadSignatures() {
+    try { return JSON.parse(localStorage.getItem(STORAGE_KEY)) || []; }
+    catch { return []; }
+  }
+  function saveSignatures(list) { localStorage.setItem(STORAGE_KEY, JSON.stringify(list)); }
+  function escapeHtml(str) {
+    return String(str).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  }
+  function formatDate(iso) {
+    const d = new Date(iso);
+    const p = n => String(n).padStart(2, '0');
+    return `${p(d.getDate())}.${p(d.getMonth()+1)}.${d.getFullYear()} ${p(d.getHours())}:${p(d.getMinutes())}`;
+  }
+  function timeAgo(iso) {
+    const diff = (Date.now() - new Date(iso).getTime()) / 1000;
+    if (diff < 60) return 'только что';
+    if (diff < 3600) return Math.floor(diff / 60) + ' мин назад';
+    if (diff < 86400) return Math.floor(diff / 3600) + ' ч назад';
+    return Math.floor(diff / 86400) + ' дн назад';
+  }
+  function filterProfanity(text) {
+    if (!text) return '';
+    return text.replace(/[а-яёa-z]+/gi, word => {
+      const lower = word.toLowerCase();
+      return BAD_WORDS.some(b => lower.includes(b)) ? '***' : word;
+    });
+  }
+  function validateClass(cls) {
+    if (!cls) return { valid: true, value: '' };
+    const normalized = cls.trim().toUpperCase().replace(/\s+/g, '');
+    const match = normalized.match(/^([1-9]|1[01])([А-Я])$/);
+    return { valid: !!match, value: normalized };
+  }
+
+  // ============ UI ============
+  function showScreen(n) {
+    Object.values(screens).forEach(s => s.classList.remove('active'));
+    screens[n].classList.add('active');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+  function showMsg(text, type) {
+    msg.textContent = text;
+    msg.className = 'msg ' + type;
+    clearTimeout(showMsg._t);
+    showMsg._t = setTimeout(() => { msg.className = 'msg'; }, 4000);
+  }
+  function animateCounter(el, target) {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || target < 5) {
+      el.textContent = target;
+      return;
+    }
+    const start = Date.now();
+    const duration = 1100;
+    const from = previousCount || 0;
+    const diff = target - from;
+    function tick() {
+      const p = Math.min(1, (Date.now() - start) / duration);
+      const eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(from + diff * eased);
+      if (p < 1) requestAnimationFrame(tick);
+    }
+    tick();
+  }
+
+  let toastTimer;
+  function showToast(emoji, title, sub) {
+    document.getElementById('milestoneEmoji').textContent = emoji;
+    document.getElementById('milestoneTitle').textContent = title;
+    document.getElementById('milestoneSub').textContent = sub;
+    milestoneToast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => milestoneToast.classList.remove('show'), 4500);
+  }
+
+  function confetti() {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const canvas = document.createElement('canvas');
+    canvas.style.cssText = 'position:fixed;inset:0;pointer-events:none;z-index:9999;';
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+    document.body.appendChild(canvas);
+    const ctx = canvas.getContext('2d');
+    const colors = ['#6366f1','#a855f7','#ec4899','#10b981','#f59e0b','#3b82f6'];
+    const particles = Array.from({length: 150}, () => ({
+      x: window.innerWidth / 2,
+      y: window.innerHeight / 2,
+      vx: (Math.random() - 0.5) * 18,
+      vy: (Math.random() - 0.5) * 18 - 5,
+      size: 6 + Math.random() * 8,
+      color: colors[Math.floor(Math.random() * colors.length)],
+      rotation: Math.random() * 360,
+      vRotation: (Math.random() - 0.5) * 25,
+      life: 1
+    }));
+    function tick() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      let alive = false;
+      particles.forEach(p => {
+        p.x += p.vx; p.y += p.vy; p.vy += 0.45; p.vx *= 0.99;
+        p.rotation += p.vRotation; p.life -= 0.008;
+        if (p.life > 0) {
+          alive = true;
+          ctx.save();
+          ctx.globalAlpha = Math.max(0, p.life);
+          ctx.translate(p.x, p.y);
+          ctx.rotate(p.rotation * Math.PI / 180);
+          ctx.fillStyle = p.color;
+          ctx.fillRect(-p.size/2, -p.size/2, p.size, p.size * 0.6);
+          ctx.restore();
+        }
+      });
+      if (alive) requestAnimationFrame(tick);
+      else canvas.remove();
+    }
+    tick();
+  }
+
+  // ============ РЕНДЕР ============
+  function getFilteredList() {
+    const list = loadSignatures().slice().reverse();
+    const q = (searchInput.value || '').trim().toLowerCase();
+    let filtered = q ? list.filter(s =>
+      s.name.toLowerCase().includes(q) ||
+      (s.comment || '').toLowerCase().includes(q) ||
+      (s.cls || '').toLowerCase().includes(q)
+    ) : list;
+    const sortBy = sortSelect.value || 'newest';
+    if (sortBy === 'oldest') filtered = filtered.slice().reverse();
+    else if (sortBy === 'class') filtered = filtered.slice().sort((a, b) => (a.cls || 'zzz').localeCompare(b.cls || 'zzz', 'ru'));
+    return filtered;
+  }
+
+  function renderSignatures() {
+    const list = getFilteredList();
+    if (list.length === 0) {
+      const total = loadSignatures().length;
+      sigList.innerHTML = total === 0
+        ? '<div class="empty"><span class="empty-emoji">🕊️</span>Пока никто не подписал. Будьте первым!</div>'
+        : '<div class="empty"><span class="empty-emoji">🔍</span>Ничего не найдено по запросу</div>';
+      return;
+    }
+    sigList.innerHTML = list.map(s => {
+      const avatar = s.emoji || (s.name || '?').trim().charAt(0).toUpperCase();
+      return `
+        <div class="sig-item">
+          <div class="sig-avatar">${escapeHtml(avatar)}</div>
+          <div class="sig-body">
+            <div class="sig-name">
+              ${escapeHtml(s.name)}
+              ${s.cls ? `<span class="sig-class">${escapeHtml(s.cls)}</span>` : ''}
+            </div>
+            ${s.comment ? `<div class="sig-comment">«${escapeHtml(s.comment)}»</div>` : ''}
+            <div class="sig-date">${formatDate(s.date)}</div>
+          </div>
+        </div>
+      `;
+    }).join('');
+  }
+
+  function renderRecent() {
+    const list = loadSignatures();
+    if (list.length === 0) { recentCard.style.display = 'none'; return; }
+    recentCard.style.display = 'block';
+    const recent = list.slice(-3).reverse();
+    recentList.innerHTML = recent.map(s => {
+      const avatar = s.emoji || (s.name || '?').trim().charAt(0).toUpperCase();
+      return `
+        <div class="recent-item">
+          <div class="mini-avatar">${escapeHtml(avatar)}</div>
+          <span><b>${escapeHtml(s.name)}</b>${s.cls ? ' · ' + escapeHtml(s.cls) : ''}</span>
+          <span class="time">${timeAgo(s.date)}</span>
+        </div>
+      `;
+    }).join('');
+  }
+
+  function renderTopClasses() {
+    const list = loadSignatures();
+    const counts = {};
+    list.forEach(s => { if (s.cls) counts[s.cls] = (counts[s.cls] || 0) + 1; });
+    const top = Object.entries(counts).sort((a,b) => b[1]-a[1]).slice(0, 5);
+    if (top.length === 0) { topClassesCard.style.display = 'none'; return; }
+    topClassesCard.style.display = 'block';
+    const max = top[0][1];
+    topClassesList.innerHTML = top.map(([cls, cnt], i) => `
+      <div class="class-row">
+        <div class="class-rank ${i < 3 ? 'rank-' + (i+1) : ''}">${i+1}</div>
+        <div class="class-name">${escapeHtml(cls)}</div>
+        <div class="class-bar-wrap"><div class="class-bar" style="width: ${(cnt/max)*100}%"></div></div>
+        <div class="class-count">${cnt}</div>
+      </div>
+    `).join('');
+  }
+
+  function renderActivity() {
+    const list = loadSignatures();
+    if (list.length === 0) { activityCard.style.display = 'none'; return; }
+    const days = {};
+    list.forEach(s => {
+      const d = new Date(s.date);
+      const key = `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+      days[key] = (days[key] || 0) + 1;
+    });
+    const sorted = Object.entries(days).sort();
+    const last7 = [];
+    for (let i = 6; i >= 0; i--) {
+      const d = new Date();
+      d.setDate(d.getDate() - i);
+      const key = `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+      last7.push({ key, label: `${d.getDate()}.${String(d.getMonth()+1).padStart(2,'0')}`, count: days[key] || 0 });
+    }
+    if (last7.every(d => d.count === 0)) { activityCard.style.display = 'none'; return; }
+    activityCard.style.display = 'block';
+    const max = Math.max(...last7.map(d => d.count), 1);
+    activityChart.innerHTML = last7.map(d => `
+      <div class="chart-col">
+        <div class="chart-bar-value">${d.count || ''}</div>
+        <div class="chart-bar" style="height: ${Math.max(4, (d.count/max)*80)}px"></div>
+        <div class="chart-date">${d.label}</div>
+      </div>
+    `).join('');
+  }
+
+  function render() {
+    const list = loadSignatures();
+    hintCount.textContent = list.length;
+    animateCounter(countNum, list.length);
+    previousCount = list.length;
+
+    const percent = Math.min(100, Math.round((list.length / GOAL) * 100));
+    progressBar.style.width = percent + '%';
+
+    const remaining = Math.max(0, GOAL - list.length);
+    if (remaining > 0) {
+      progressText.innerHTML = `До цели <b>${remaining}</b> ${remaining === 1 ? 'подпись' : remaining < 5 ? 'подписи' : 'подписей'}`;
+    } else {
+      progressText.innerHTML = `🎉 <b>Цель достигнута!</b>`;
+    }
+
+    const dayAgo = Date.now() - 86400000;
+    const last24 = list.filter(s => new Date(s.date).getTime() > dayAgo).length;
+    meta24h.textContent = `За 24 часа: ${last24}`;
+    metaRemaining.textContent = remaining > 0 ? `Осталось: ${remaining}` : `Цель взята 🏆`;
+
+    renderSignatures();
+    renderRecent();
+    renderTopClasses();
+    renderActivity();
+  }
+
+  // ============ QR ============
+  function renderQR() {
+    const url = window.location.href.split('#')[0].split('?')[0];
+    const qr = document.getElementById('qrImg');
+    qr.src = `https://api.qrserver.com/v1/create-qr-code/?size=220x220&margin=0&data=${encodeURIComponent(url)}`;
+  }
+
+  // ============ НАВИГАЦИЯ ============
+  document.getElementById('toFormBtn').addEventListener('click', () => showScreen(2));
+  document.getElementById('viewSigsBtn').addEventListener('click', () => showScreen(3));
+  document.getElementById('toFormFromListBtn').addEventListener('click', () => showScreen(2));
+  document.querySelectorAll('[data-home]').forEach(btn => btn.addEventListener('click', () => showScreen(1)));
+
+  // ============ ФОРМА ============
+  document.querySelectorAll('.chip').forEach(chip => {
+    chip.addEventListener('click', () => {
+      commentInput.value = chip.dataset.phrase;
+      commentInput.focus();
+    });
+  });
+
+  document.querySelectorAll('.emoji-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.emoji-btn').forEach(b => b.classList.remove('selected'));
+      btn.classList.add('selected');
+      selectedEmoji = btn.dataset.emoji;
+    });
+  });
+
+  searchInput.addEventListener('input', renderSignatures);
+  sortSelect.addEventListener('change', renderSignatures);
+
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const name = nameInput.value.trim();
+    const clsRaw = clsInput.value.trim();
+    const commentRaw = commentInput.value.trim();
+
+    if (name.length < 2) { showMsg('Введите имя (минимум 2 символа)', 'err'); return; }
+
+    const clsCheck = validateClass(clsRaw);
+    if (!clsCheck.valid) {
+      showMsg('Класс в формате «9Б» или «11А»', 'err');
+      return;
+    }
+    const cls = clsCheck.value;
+
+    const comment = filterProfanity(commentRaw);
+
+    const list = loadSignatures();
+    if (list.some(s => s.name.toLowerCase() === name.toLowerCase())) {
+      showMsg('Это имя уже подписало петицию', 'err');
+      return;
+    }
+
+    list.push({ name, cls, comment, emoji: selectedEmoji, date: new Date().toISOString() });
+    saveSignatures(list);
+    form.reset();
+    msg.className = 'msg';
+    render();
+    showScreen(3);
+
+    setTimeout(() => {
+      confetti();
+      const n = list.length;
+      if (MILESTONES[n]) {
+        showToast(MILESTONES[n].emoji, MILESTONES[n].title, MILESTONES[n].sub);
+      } else {
+        showToast('🎉', `Ты — ${n}-й подписант!`, 'Спасибо, что не остался в стороне.');
+      }
+    }, 250);
+  });
+
+  // ============ ШАРИНГ ============
+  document.getElementById('shareBtn').addEventListener('click', async () => {
+    const shareData = { title: 'Петиция за свободный доступ к туалету', text: 'Подпиши петицию!', url: window.location.href };
+    try {
+      if (navigator.share) await navigator.share(shareData);
+      else { await navigator.clipboard.writeText(window.location.href); alert('Ссылка скопирована!'); }
+    } catch (err) {
+      if (err.name !== 'AbortError') {
+        try { await navigator.clipboard.writeText(window.location.href); alert('Ссылка скопирована!'); } catch {}
+      }
+    }
+  });
+
+  document.getElementById('shareTgBtn').addEventListener('click', () => {
+    const url = encodeURIComponent(window.location.href);
+    const text = encodeURIComponent('Подпиши петицию за свободный доступ к туалету в школе!');
+    window.open(`https://t.me/share/url?url=${url}&text=${text}`, '_blank');
+  });
+
+  document.getElementById('shareVkBtn').addEventListener('click', () => {
+    const url = encodeURIComponent(window.location.href);
+    const title = encodeURIComponent('Петиция за свободный доступ к туалету');
+    window.open(`https://vk.com/share.php?url=${url}&title=${title}`, '_blank');
+  });
+
+  document.getElementById('printBtn').addEventListener('click', () => window.print());
+
+  // ============ ЭКСПОРТ CSV ============
+  function exportCSV() {
+    const list = loadSignatures();
+    if (list.length === 0) { alert('Подписей пока нет'); return; }
+    const esc = s => `"${String(s).replace(/"/g, '""')}"`;
+    const header = 'Имя,Класс,Комментарий,Дата\n';
+    const rows = list.map(s => [esc(s.name), esc(s.cls || ''), esc(s.comment || ''), esc(formatDate(s.date))].join(',')).join('\n');
+    const blob = new Blob(['\ufeff' + header + rows], { type: 'text/csv;charset=utf-8;' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `petition-${new Date().toISOString().slice(0,10)}.csv`;
+    a.click();
+    URL.revokeObjectURL(url);
+  }
+
+  // ============ АДМИНКА ============
+  function openAdmin() {
+    const list = loadSignatures();
+    const dayAgo = Date.now() - 86400000;
+    const last24 = list.filter(s => new Date(s.date).getTime() > dayAgo).length;
+    const today = new Date().toISOString().slice(0,10);
+    const todayCount = list.filter(s => s.date.slice(0,10) === today).length;
+
+    document.getElementById('adminStats').innerHTML = `
+      <div class="admin-stat"><div class="num">${list.length}</div><div class="lbl">Всего подписей</div></div>
+      <div class="admin-stat"><div class="num">${last24}</div><div class="lbl">За 24 часа</div></div>
+      <div class="admin-stat"><div class="num">${todayCount}</div><div class="lbl">Сегодня</div></div>
+      <div class="admin-stat"><div class="num">${Math.round((list.length/GOAL)*100)}%</div><div class="lbl">От цели</div></div>
+    `;
+    adminPanel.style.display = 'flex';
+  }
+
+  document.getElementById('adminClose').addEventListener('click', () => adminPanel.style.display = 'none');
+  adminPanel.addEventListener('click', e => { if (e.target === adminPanel) adminPanel.style.display = 'none'; });
+  document.getElementById('adminExportCSV').addEventListener('click', exportCSV);
+  document.getElementById('adminExportJSON').addEventListener('click', () => {
+    const list = loadSignatures();
+    const blob = new Blob([JSON.stringify(list, null, 2)], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `petition-backup-${new Date().toISOString().slice(0,10)}.json`;
+    a.click();
+    URL.revokeObjectURL(url);
+  });
+  document.getElementById('adminReset').addEventListener('click', () => {
+    if (confirm('Удалить ВСЕ подписи? Действие необратимо.')) {
+      localStorage.removeItem(STORAGE_KEY);
+      previousCount = 0;
+      render();
+      adminPanel.style.display = 'none';
+    }
+  });
+
+  // ============ СТАРТ ============
+  initTheme();
+  renderQR();
+  render();
+
+  // Проверка ?admin=1
+  if (new URLSearchParams(window.location.search).get('admin') === '1') {
+    openAdmin();
+  }
+</script>
+</body>
+</html>
